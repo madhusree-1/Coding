@@ -10,6 +10,7 @@
 | [0027-remove-element](https://github.com/madhusree-1/Coding/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/madhusree-1/Coding/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/madhusree-1/Coding/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0040-combination-sum-ii](https://github.com/madhusree-1/Coding/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/madhusree-1/Coding/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/madhusree-1/Coding/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/madhusree-1/Coding/tree/master/0051-n-queens) |
@@ -747,6 +748,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhusree-1/Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0040-combination-sum-ii](https://github.com/madhusree-1/Coding/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/madhusree-1/Coding/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/madhusree-1/Coding/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/madhusree-1/Coding/tree/master/0078-subsets) |
