@@ -20,6 +20,7 @@
 | [0073-set-matrix-zeroes](https://github.com/madhusree-1/Coding/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/madhusree-1/Coding/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/madhusree-1/Coding/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/madhusree-1/Coding/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/madhusree-1/Coding/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/madhusree-1/Coding/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -364,6 +365,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhusree-1/Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/madhusree-1/Coding/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/madhusree-1/Coding/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/madhusree-1/Coding/tree/master/0151-reverse-words-in-a-string) |
 | [0241-different-ways-to-add-parentheses](https://github.com/madhusree-1/Coding/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/madhusree-1/Coding/tree/master/0242-valid-anagram) |
@@ -393,6 +395,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/madhusree-1/Coding/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/madhusree-1/Coding/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
 | [0498-diagonal-traverse](https://github.com/madhusree-1/Coding/tree/master/0498-diagonal-traverse) |
 | [0566-reshape-the-matrix](https://github.com/madhusree-1/Coding/tree/master/0566-reshape-the-matrix) |
 | [1260-shift-2d-grid](https://github.com/madhusree-1/Coding/tree/master/1260-shift-2d-grid) |
@@ -659,6 +662,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/madhusree-1/Coding/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/madhusree-1/Coding/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/madhusree-1/Coding/tree/master/0100-same-tree) |
@@ -752,6 +756,7 @@
 | [0051-n-queens](https://github.com/madhusree-1/Coding/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/madhusree-1/Coding/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/madhusree-1/Coding/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/madhusree-1/Coding/tree/master/0089-gray-code) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/madhusree-1/Coding/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/madhusree-1/Coding/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
