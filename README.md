@@ -754,6 +754,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhusree-1/Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0040-combination-sum-ii](https://github.com/madhusree-1/Coding/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/madhusree-1/Coding/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/madhusree-1/Coding/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/madhusree-1/Coding/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/madhusree-1/Coding/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
@@ -848,4 +849,5 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/madhusree-1/Coding/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/madhusree-1/Coding/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
