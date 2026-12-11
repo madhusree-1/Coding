@@ -296,6 +296,7 @@
 | [0728-self-dividing-numbers](https://github.com/madhusree-1/Coding/tree/master/0728-self-dividing-numbers) |
 | [0830-largest-triangle-area](https://github.com/madhusree-1/Coding/tree/master/0830-largest-triangle-area) |
 | [0909-stone-game](https://github.com/madhusree-1/Coding/tree/master/0909-stone-game) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/madhusree-1/Coding/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1086-divisor-game](https://github.com/madhusree-1/Coding/tree/master/1086-divisor-game) |
 | [1266-minimum-time-visiting-all-points](https://github.com/madhusree-1/Coding/tree/master/1266-minimum-time-visiting-all-points) |
 | [1411-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madhusree-1/Coding/tree/master/1411-convert-binary-number-in-a-linked-list-to-integer) |
@@ -375,6 +376,7 @@
 | [0443-string-compression](https://github.com/madhusree-1/Coding/tree/master/0443-string-compression) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/madhusree-1/Coding/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0692-top-k-frequent-words](https://github.com/madhusree-1/Coding/tree/master/0692-top-k-frequent-words) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/madhusree-1/Coding/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/madhusree-1/Coding/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/madhusree-1/Coding/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/madhusree-1/Coding/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
@@ -815,11 +817,13 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/madhusree-1/Coding/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/madhusree-1/Coding/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/madhusree-1/Coding/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/madhusree-1/Coding/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/madhusree-1/Coding/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/madhusree-1/Coding/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Prime Factorization
