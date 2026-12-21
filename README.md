@@ -17,6 +17,7 @@
 | [0053-maximum-subarray](https://github.com/madhusree-1/Coding/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/madhusree-1/Coding/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/madhusree-1/Coding/tree/master/0055-jump-game) |
+| [0068-text-justification](https://github.com/madhusree-1/Coding/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/madhusree-1/Coding/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/madhusree-1/Coding/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/madhusree-1/Coding/tree/master/0078-subsets) |
@@ -208,6 +209,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/madhusree-1/Coding/tree/master/0054-spiral-matrix) |
+| [0068-text-justification](https://github.com/madhusree-1/Coding/tree/master/0068-text-justification) |
 | [0412-fizz-buzz](https://github.com/madhusree-1/Coding/tree/master/0412-fizz-buzz) |
 | [0495-teemo-attacking](https://github.com/madhusree-1/Coding/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/madhusree-1/Coding/tree/master/0498-diagonal-traverse) |
@@ -367,6 +369,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhusree-1/Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/madhusree-1/Coding/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/madhusree-1/Coding/tree/master/0049-group-anagrams) |
+| [0068-text-justification](https://github.com/madhusree-1/Coding/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/madhusree-1/Coding/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/madhusree-1/Coding/tree/master/0151-reverse-words-in-a-string) |
 | [0241-different-ways-to-add-parentheses](https://github.com/madhusree-1/Coding/tree/master/0241-different-ways-to-add-parentheses) |
